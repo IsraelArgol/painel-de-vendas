@@ -1,0 +1,7 @@
+# Comando para instalar as dependências do backend
+[build]
+  command = "npm install"
+
+# Diz ao Netlify onde encontrar as funções de backend
+[functions]
+  directory = "netlify/functions"
